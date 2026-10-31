@@ -17,6 +17,8 @@ A school teacher, mentor, and instructor, and a lifelong learner at heart.
 [![Watch the playlist on YouTube](https://i.ytimg.com/vi/uUXWHKEioCw/hqdefault.jpg?sqp=-oaymwEXCNACELwBSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLACfXCCysXj0_QuOBhMp5SVdFIbLw)](https://youtube.com/playlist?list=PLw20OwtGqinwU4fRybAXWW9HGwilsCDqm&si=LCciYih6LjiDSRKI)
 [![Watch the playlist on YouTube](https://i.ytimg.com/vi/eB-icYOoJYA/hqdefault.jpg?sqp=-oaymwEXCNACELwBSFryq4qpAwkIARUAAIhCGAE=&rs=AOn4CLB-BSDnnUOqfEqazIzWU_3C6D_Efw)](https://youtube.com/playlist?list=PLw20OwtGqinyRLiULf-2JhmZ46AxHHWHz&si=MrRPq41S6Mnvifq0)
 
+[![Watch the playlist on YouTube](https://i.ytimg.com/vi/66DEg4Pi5-g/hqdefault.jpg?sqp=-oaymwEXCNACELwBSFryq4qpAwkIARUAAIhCGAGi85f_Aw4Iwum20wYY4OoEIOCoAQ==&rs=AOn4CLCkEqnp--VDuqZtOJ87DdDVpl-T4g&usqp=CBU)](https://youtube.com/playlist?list=PLRbBW2Duuj5U&si=eAKtj9ElO_ksUo86)
+
 ### 🤝 Connect with me:
 
 <a href="https://www.linkedin.com/in/bishalrijal08/"><img align="left" src="https://raw.githubusercontent.com/yushi1007/yushi1007/main/images/linkedin.svg" alt="Bishal Rijal | Digital Bishal | LinkedIn" width="21px"/></a>

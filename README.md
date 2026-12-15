@@ -79,5 +79,10 @@ A school teacher, mentor, and instructor, and a lifelong learner at heart.
     <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> 
   </a> 
 </p>
-
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=bishaldsrijal&theme=tokyonight&hide_border=true"
+    alt="Bishal Rijal's GitHub Streak"
+  />
+</p>
 
